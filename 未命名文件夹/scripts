@@ -1,0 +1,10 @@
+<script>start("/Users/tanxin/Desktop/666/scripts/");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("align-subtitles.ts","align-subtitles.ts",0,1401,"1.4 kB",1786977429,"2026/8/17 22:37:09");</script>
+<script>addRow("cli.ts","cli.ts",0,2731,"2.7 kB",1786977429,"2026/8/17 22:37:09");</script>
+<script>addRow("import-episode.ts","import-episode.ts",0,1500,"1.5 kB",1786977429,"2026/8/17 22:37:09");</script>
+<script>addRow("import-raw-episode.ts","import-raw-episode.ts",0,3156,"3.1 kB",1786977429,"2026/8/17 22:37:09");</script>
+<script>addRow("import-subtitles.ts","import-subtitles.ts",0,2661,"2.6 kB",1786977429,"2026/8/17 22:37:09");</script>
+<script>addRow("self-check-search.ts","self-check-search.ts",0,740,"740 B",1786977429,"2026/8/17 22:37:09");</script>
+<script>addRow("self-check-subtitles.ts","self-check-subtitles.ts",0,1150,"1.1 kB",1786977429,"2026/8/17 22:37:09");</script>
+<script>addRow("upload-video.ts","upload-video.ts",0,1493,"1.5 kB",1786977429,"2026/8/17 22:37:09");</script>

@@ -1,0 +1,5 @@
+# Keep empty folders in git after ignoring raw media files.
+# Actual files belong here:
+#   assets/raw/videos/S01E01.mp4
+#   assets/raw/subtitles/S01E01.en.srt
+#   assets/raw/subtitles/S01E01.zh.srt

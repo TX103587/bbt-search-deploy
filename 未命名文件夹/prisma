@@ -1,0 +1,4 @@
+<script>start("/Users/tanxin/Desktop/666/prisma/");</script>
+<script>onHasParentDirectory();</script>
+<script>addRow("migrations","migrations",1,128,"128 B",1786892300,"2026/8/16 22:58:20");</script>
+<script>addRow("schema.prisma","schema.prisma",0,1611,"1.6 kB",1786965926,"2026/8/17 19:25:26");</script>
